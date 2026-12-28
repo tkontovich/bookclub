@@ -78,6 +78,19 @@
     "created_at": "2026-08-12T16:55:49.665682+00:00"
   },
   {
+    "id": "2d3f0b22-42a1-4ef0-9558-22488d93d545",
+    "round_id": null,
+    "title": "Yellowface",
+    "author": "R. F. Kuang",
+    "cover_url": "https://covers.openlibrary.org/b/id/13195421-L.jpg",
+    "description": null,
+    "google_books_id": "/works/OL29050559W",
+    "picker_id": "3ed42a05-5b02-481f-a787-2f4a42997a10",
+    "status": "current",
+    "date_discussed": null,
+    "created_at": "2026-12-28T04:37:39.362757+00:00"
+  },
+  {
     "id": "3083dd3e-2c00-477a-8add-e38e0c03ae88",
     "round_id": null,
     "title": "Get in My Swamp",
@@ -268,8 +281,8 @@
     "description": null,
     "google_books_id": "/works/OL23020966W",
     "picker_id": "d70a3d10-4e09-4583-8160-14f3523f9ddd",
-    "status": "current",
-    "date_discussed": null,
+    "status": "past",
+    "date_discussed": "2026-12-22",
     "created_at": "2026-11-13T23:22:18.675415+00:00"
   },
   {

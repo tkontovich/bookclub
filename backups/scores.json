@@ -184,6 +184,14 @@
     "absent": true
   },
   {
+    "id": "1e12c2c7-ee72-4055-8c5e-0c3f21648bd9",
+    "book_id": "b0d58b7f-0b7e-43f8-bb64-237822b11d17",
+    "member_id": "d2f1e1a8-f42e-4904-93cd-ff27c5f7c7d1",
+    "score": 7.6,
+    "created_at": "2026-12-23T23:11:23.968432+00:00",
+    "absent": false
+  },
+  {
     "id": "204e7297-5fa2-4554-a6cc-92923c8ee9fe",
     "book_id": "9b4af5c3-28c5-4bf6-accd-426904b889f1",
     "member_id": "d2f1e1a8-f42e-4904-93cd-ff27c5f7c7d1",
@@ -488,6 +496,14 @@
     "absent": false
   },
   {
+    "id": "4c43cde4-8fc9-4f42-951e-571d077108c9",
+    "book_id": "b0d58b7f-0b7e-43f8-bb64-237822b11d17",
+    "member_id": "52636256-75a6-4eb2-95b5-0758355ed085",
+    "score": 7.4,
+    "created_at": "2026-12-23T23:11:23.968432+00:00",
+    "absent": false
+  },
+  {
     "id": "4c8504e1-4b6a-4587-85ab-bd26961cd160",
     "book_id": "c7542d57-afde-4fef-a66e-bd4160a80d8a",
     "member_id": "777519ea-2cb1-4a9e-aaa2-bc27d0a7abbc",
@@ -600,6 +616,14 @@
     "absent": true
   },
   {
+    "id": "5cf3d96a-c2ee-4319-b45a-ee85773cbf54",
+    "book_id": "b0d58b7f-0b7e-43f8-bb64-237822b11d17",
+    "member_id": "777519ea-2cb1-4a9e-aaa2-bc27d0a7abbc",
+    "score": 9,
+    "created_at": "2026-12-23T23:11:23.968432+00:00",
+    "absent": false
+  },
+  {
     "id": "617b19f8-1f70-4157-8e95-26ddbcc19270",
     "book_id": "c2ee798a-332c-41b5-a153-857afe6178ec",
     "member_id": "52636256-75a6-4eb2-95b5-0758355ed085",
@@ -694,6 +718,14 @@
     "score": 7.8,
     "created_at": "2026-08-12T17:16:04.420017+00:00",
     "absent": false
+  },
+  {
+    "id": "6cdd15b5-c4f4-40cf-af21-03a35504ba5a",
+    "book_id": "b0d58b7f-0b7e-43f8-bb64-237822b11d17",
+    "member_id": "a5bd78ab-1bbb-4678-a93a-c8027b5fee59",
+    "score": null,
+    "created_at": "2026-12-23T23:11:23.968432+00:00",
+    "absent": true
   },
   {
     "id": "6d776ca3-0eaa-4820-b210-a2beb376b855",
@@ -853,6 +885,14 @@
     "member_id": "52636256-75a6-4eb2-95b5-0758355ed085",
     "score": 9.3,
     "created_at": "2026-08-12T17:16:04.420017+00:00",
+    "absent": false
+  },
+  {
+    "id": "833a92e4-89f1-4d8a-8e23-b557d46ce7f2",
+    "book_id": "b0d58b7f-0b7e-43f8-bb64-237822b11d17",
+    "member_id": "4a6e8082-dc07-407d-9c01-8b7f2f11a4b9",
+    "score": 8.3,
+    "created_at": "2026-12-23T23:11:23.968432+00:00",
     "absent": false
   },
   {
@@ -1048,11 +1088,27 @@
     "absent": false
   },
   {
+    "id": "a60f497e-7e7c-418c-b7a2-0f8a86c31d1e",
+    "book_id": "b0d58b7f-0b7e-43f8-bb64-237822b11d17",
+    "member_id": "3ed42a05-5b02-481f-a787-2f4a42997a10",
+    "score": 8.5,
+    "created_at": "2026-12-23T23:11:23.968432+00:00",
+    "absent": false
+  },
+  {
     "id": "a7fe326f-e088-4a03-aba0-63c23c33c2bf",
     "book_id": "8687bef2-a45e-4698-88df-1344be31a2bd",
     "member_id": "4a6e8082-dc07-407d-9c01-8b7f2f11a4b9",
     "score": 6.3,
     "created_at": "2026-11-13T23:21:23.543037+00:00",
+    "absent": false
+  },
+  {
+    "id": "a86d6cd8-2963-403f-804c-32f5850cd7dc",
+    "book_id": "b0d58b7f-0b7e-43f8-bb64-237822b11d17",
+    "member_id": "5171da29-2029-4fbc-910a-00066638b64f",
+    "score": 9.2,
+    "created_at": "2026-12-23T23:11:23.968432+00:00",
     "absent": false
   },
   {
@@ -1341,6 +1397,14 @@
     "member_id": "d70a3d10-4e09-4583-8160-14f3523f9ddd",
     "score": 5,
     "created_at": "2026-08-12T16:28:48.301856+00:00",
+    "absent": false
+  },
+  {
+    "id": "cab72158-bed5-4c84-baa1-b5b23fae46ed",
+    "book_id": "b0d58b7f-0b7e-43f8-bb64-237822b11d17",
+    "member_id": "d70a3d10-4e09-4583-8160-14f3523f9ddd",
+    "score": 9,
+    "created_at": "2026-12-23T23:11:23.968432+00:00",
     "absent": false
   },
   {
